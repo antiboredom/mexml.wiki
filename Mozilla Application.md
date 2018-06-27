@@ -17,8 +17,6 @@ Awardees are selected based on quantitative scoring of their applications by a r
 
 *6/26/2018*
 
-Machine learning programs are a result of two things: series of algorithms and the data that is fed to those algorithms. We aim to intervene on the data that goes into algorithms. Input 
-
 We're going to recreate or reimplement the foundational datasets for AI and machine learning, but with a broader mind and an eye to inclusion. Making this recreation an artistic exercise as well as a practical one. 
 
 It's not just recreating the dataset practically, but in a more creative sense as well.
@@ -26,10 +24,6 @@ It's not just recreating the dataset practically, but in a more creative sense a
 
 
 Individual projects are an example or demonstration of the particular dataset. Reinterpreting as well as recreating. But we will still create usable datasets. 
-
-
-
-We'll be creating a suite of datasets that aim to 
 
 
 
